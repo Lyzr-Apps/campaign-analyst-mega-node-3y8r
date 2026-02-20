@@ -1,0 +1,46 @@
+{
+  "agent_name": "Teams Delivery Agent",
+  "agent_id": "69982011849501fb4267fbd8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "formatted_report": {
+            "type": "string"
+          },
+          "delivery_status": {
+            "type": "string"
+          },
+          "channel_name": {
+            "type": "string"
+          },
+          "team_name": {
+            "type": "string"
+          },
+          "delivered_at": {
+            "type": "string"
+          },
+          "message_preview": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "formatted_report",
+          "delivery_status",
+          "channel_name",
+          "team_name",
+          "delivered_at",
+          "message_preview"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

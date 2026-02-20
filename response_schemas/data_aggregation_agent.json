@@ -1,0 +1,139 @@
+{
+  "agent_name": "Data Aggregation Agent",
+  "agent_id": "69981fde3b428c945f96fdd6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "campaign_metrics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "campaign_name": {
+                  "type": "string"
+                },
+                "impressions": {
+                  "type": "string"
+                },
+                "clicks": {
+                  "type": "string"
+                },
+                "conversions": {
+                  "type": "string"
+                },
+                "spend": {
+                  "type": "string"
+                },
+                "revenue": {
+                  "type": "string"
+                },
+                "ctr": {
+                  "type": "string"
+                },
+                "roas": {
+                  "type": "string"
+                },
+                "cpa": {
+                  "type": "string"
+                },
+                "conversion_rate": {
+                  "type": "string"
+                },
+                "spend_efficiency": {
+                  "type": "string"
+                },
+                "performance_rating": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "campaign_name",
+                "impressions",
+                "clicks",
+                "conversions",
+                "spend",
+                "revenue",
+                "ctr",
+                "roas",
+                "cpa",
+                "conversion_rate",
+                "spend_efficiency",
+                "performance_rating"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "aggregate_summary": {
+            "type": "object",
+            "properties": {
+              "total_impressions": {
+                "type": "string"
+              },
+              "total_clicks": {
+                "type": "string"
+              },
+              "total_conversions": {
+                "type": "string"
+              },
+              "total_spend": {
+                "type": "string"
+              },
+              "total_revenue": {
+                "type": "string"
+              },
+              "avg_ctr": {
+                "type": "string"
+              },
+              "avg_roas": {
+                "type": "string"
+              },
+              "avg_cpa": {
+                "type": "string"
+              },
+              "avg_conversion_rate": {
+                "type": "string"
+              },
+              "overall_performance": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "total_impressions",
+              "total_clicks",
+              "total_conversions",
+              "total_spend",
+              "total_revenue",
+              "avg_ctr",
+              "avg_roas",
+              "avg_cpa",
+              "avg_conversion_rate",
+              "overall_performance"
+            ],
+            "additionalProperties": false
+          },
+          "data_source_note": {
+            "type": "string"
+          },
+          "analysis_period": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "campaign_metrics",
+          "aggregate_summary",
+          "data_source_note",
+          "analysis_period"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

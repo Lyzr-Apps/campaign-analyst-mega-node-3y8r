@@ -1,0 +1,137 @@
+{
+  "agent_name": "Trend & Insight Agent",
+  "agent_id": "69981fde3b428c945f96fdd8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "trends": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "metric": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "magnitude": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "metric",
+                "direction",
+                "description",
+                "magnitude"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "anomalies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "campaign": {
+                  "type": "string"
+                },
+                "metric": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "severity": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "campaign",
+                "metric",
+                "description",
+                "severity"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "benchmark_comparison": {
+            "type": "object",
+            "properties": {
+              "summary": {
+                "type": "string"
+              },
+              "above_benchmark": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "below_benchmark": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "summary",
+              "above_benchmark",
+              "below_benchmark"
+            ],
+            "additionalProperties": false
+          },
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "priority": {
+                  "type": "string"
+                },
+                "expected_impact": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "title",
+                "description",
+                "priority",
+                "expected_impact"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "overall_assessment": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "trends",
+          "anomalies",
+          "benchmark_comparison",
+          "recommendations",
+          "overall_assessment"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "agents": {
+    "campaign_report_coordinator": {
+      "agent_id": "69981ff43b428c945f96fddc",
+      "name": "Campaign Report Coordinator",
+      "type": "manager",
+      "managed_agents": [
+        {
+          "agent_id": "69981fde3b428c945f96fdd6",
+          "name": "Data Aggregation Agent"
+        },
+        {
+          "agent_id": "69981fde3b428c945f96fdd8",
+          "name": "Trend & Insight Agent"
+        }
+      ]
+    },
+    "data_aggregation_agent": {
+      "agent_id": "69981fde3b428c945f96fdd6",
+      "name": "Data Aggregation Agent",
+      "type": "sub-agent"
+    },
+    "trend_insight_agent": {
+      "agent_id": "69981fde3b428c945f96fdd8",
+      "name": "Trend & Insight Agent",
+      "type": "sub-agent"
+    },
+    "teams_delivery_agent": {
+      "agent_id": "69982011849501fb4267fbd8",
+      "name": "Teams Delivery Agent",
+      "type": "independent",
+      "tools": [
+        "MSTEAMS_SEND_CHANNEL_MESSAGE",
+        "MSTEAMS_LIST_ALL_CHANNELS",
+        "MSTEAMS_LIST_JOINED_TEAMS"
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "agent_name": "Campaign Report Coordinator",
+  "agent_id": "69981ff43b428c945f96fddc",
+  "description": "Coordinates the data aggregation and trend analysis sub-agents, combines their outputs into a single comprehensive campaign performance report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "metric_summary": [
+      {
+        "metric_name": "string",
+        "value": "string",
+        "change": "string",
+        "rating": "string"
+      }
+    ],
+    "campaign_details": [
+      {
+        "campaign_name": "string",
+        "performance_rating": "string",
+        "key_metrics": "string",
+        "highlights": "string"
+      }
+    ],
+    "trend_analysis": [
+      {
+        "trend": "string",
+        "direction": "string",
+        "description": "string"
+      }
+    ],
+    "anomalies": [
+      {
+        "campaign": "string",
+        "issue": "string",
+        "severity": "string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "data_notes": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "metric_summary": [
+      {
+        "metric_name": "sample string",
+        "value": "sample string",
+        "change": "sample string",
+        "rating": "sample string"
+      }
+    ],
+    "campaign_details": [
+      {
+        "campaign_name": "sample string",
+        "performance_rating": "sample string",
+        "key_metrics": "sample string",
+        "highlights": "sample string"
+      }
+    ],
+    "trend_analysis": [
+      {
+        "trend": "sample string",
+        "direction": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "anomalies": [
+      {
+        "campaign": "sample string",
+        "issue": "sample string",
+        "severity": "sample string"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string",
+        "expected_impact": "sample string"
+      }
+    ],
+    "data_notes": "sample string"
+  }
+}

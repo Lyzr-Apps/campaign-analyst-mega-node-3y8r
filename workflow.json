@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Report Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Campaign Report Coordinator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "data_aggregation_agent",
+      "type": "Agent",
+      "label": "Data Aggregation Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "trend_insight_agent",
+      "type": "Agent",
+      "label": "Trend & Insight Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "teams_delivery_agent",
+      "type": "Agent",
+      "label": "Teams Delivery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Report Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "data_aggregation_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "trend_insight_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "teams_delivery_agent"
+    },
+    {
+      "source": "teams_delivery_agent",
+      "target": "output_node"
+    }
+  ]
+}

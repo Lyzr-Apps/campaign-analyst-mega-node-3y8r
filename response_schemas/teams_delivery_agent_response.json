@@ -1,0 +1,24 @@
+{
+  "agent_name": "Teams Delivery Agent",
+  "agent_id": "69982011849501fb4267fbd8",
+  "description": "Formats the approved report into a structured Teams message and delivers it to the configured Microsoft Teams channel",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "formatted_report": "string",
+    "delivery_status": "string",
+    "channel_name": "string",
+    "team_name": "string",
+    "delivered_at": "string",
+    "message_preview": "string"
+  },
+  "example_response": {
+    "formatted_report": "sample string",
+    "delivery_status": "sample string",
+    "channel_name": "sample string",
+    "team_name": "sample string",
+    "delivered_at": "sample string",
+    "message_preview": "sample string"
+  }
+}

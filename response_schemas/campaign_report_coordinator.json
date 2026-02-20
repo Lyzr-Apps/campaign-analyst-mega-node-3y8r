@@ -1,0 +1,162 @@
+{
+  "agent_name": "Campaign Report Coordinator",
+  "agent_id": "69981ff43b428c945f96fddc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "executive_summary": {
+            "type": "string"
+          },
+          "metric_summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "metric_name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                },
+                "change": {
+                  "type": "string"
+                },
+                "rating": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "metric_name",
+                "value",
+                "change",
+                "rating"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "campaign_details": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "campaign_name": {
+                  "type": "string"
+                },
+                "performance_rating": {
+                  "type": "string"
+                },
+                "key_metrics": {
+                  "type": "string"
+                },
+                "highlights": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "campaign_name",
+                "performance_rating",
+                "key_metrics",
+                "highlights"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "trend_analysis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "trend": {
+                  "type": "string"
+                },
+                "direction": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "trend",
+                "direction",
+                "description"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "anomalies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "campaign": {
+                  "type": "string"
+                },
+                "issue": {
+                  "type": "string"
+                },
+                "severity": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "campaign",
+                "issue",
+                "severity"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "description": {
+                  "type": "string"
+                },
+                "priority": {
+                  "type": "string"
+                },
+                "expected_impact": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "title",
+                "description",
+                "priority",
+                "expected_impact"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "data_notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "executive_summary",
+          "metric_summary",
+          "campaign_details",
+          "trend_analysis",
+          "anomalies",
+          "recommendations",
+          "data_notes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}
